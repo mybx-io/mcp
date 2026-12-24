@@ -1,4 +1,4 @@
-# Publishes server.json to the Official MCP Registry. Started by hand only. A published version cannot be changed or deleted there.
+# Publishes server.json to the Official MCP Registry. Started by hand only, and it waits for an approval. A published version cannot be changed or deleted there.
 name: Publish to the MCP Registry
 on:
   workflow_dispatch:
@@ -8,6 +8,7 @@ permissions: {contents: read}
 jobs:
   publish:
     runs-on: ubuntu-latest
+    environment: registry # waits for the approval of its reviewer (Settings, Environments)
     timeout-minutes: 5
     permissions: {contents: read, id-token: write} # id-token: signs in to the registry as this GitHub organization, without a stored key
     steps:

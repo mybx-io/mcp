@@ -19,9 +19,9 @@ No account is needed to start. [中文说明](#中文)
 | **Claude Code** | `claude plugin marketplace add mybx-io/mcp`, then `claude plugin install mybx@mybx` |
 | **Codex** | `codex mcp add mybx --url https://mybx.io/mcp` |
 | **Gemini CLI** | `gemini extensions install https://github.com/mybx-io/mcp` |
-| **Cursor · VS Code** | One-click buttons on [mybx.io/connect](https://mybx.io/connect?ref=gh-mcp) |
+| **VS Code** | One-click button on [mybx.io/connect](https://mybx.io/connect?ref=gh-mcp) |
 
-TRAE, Qoder, CodeBuddy, Dify, Windsurf, Zed, Copilot and more: [every app, step by step](./docs/apps.md). Any other AI that speaks MCP takes the address as it is: Streamable HTTP, no sign-in.
+TRAE, CodeBuddy, Dify, Devin Desktop, Zed, Copilot and more: [every app, step by step](./docs/apps.md), with what we tested and what we did not. Any other AI that speaks MCP takes the address as it is: Streamable HTTP, no sign-in.
 
 ## Then ask
 
@@ -33,7 +33,7 @@ TRAE, Qoder, CodeBuddy, Dify, Windsurf, Zed, Copilot and more: [every app, step 
 
 ## What it can do
 
-14 tools. Most only read. The few that change something ask for your yes first where it matters: publishing a check-in, claiming your profile, and any order or payment. See [the list](./docs/tools.md), written from the live server.
+14 tools. Most only read. The few that change something ask for your yes first where it matters: publishing a check-in, opening a circle, claiming your profile, and any order or payment. For an order or a payment the server does nothing unless your AI states that you agreed; the other questions are asked by your AI, as our instructions tell it. See [the list](./docs/tools.md), written from the live server.
 
 You pay on the checkout page yourself, or confirm a Credits payment with a code sent to your email. [Terms and refunds](https://mybx.io/terms#refunds) · [Privacy](https://mybx.io/privacy)
 
@@ -67,12 +67,12 @@ https://mybx.io/mcp
 
 | 你的 AI | 怎么做 |
 | :--- | :--- |
-| **TRAE · Qoder（通义灵码）· CodeBuddy** | 在 MCP 设置里手动添加，[照这里复制](./docs/apps.md#china--中国) |
-| **阿里云百炼 · 华为云 · Dify** | 新建自定义 MCP，类型选 HTTP，填地址，[逐步说明](./docs/apps.md#china--中国) |
+| **TRAE · CodeBuddy · WorkBuddy** | 在 MCP 设置里手动添加，[照这里复制](./docs/apps.md#china--中国) |
+| **阿里云百炼 · 华为云 · Dify** | 新建自定义 MCP，[逐步说明](./docs/apps.md#china--中国) |
 | **Claude** | 打开[连接器](https://claude.ai/customize/connectors)，按 **+**，添加自定义连接器，粘贴地址 |
 | **ChatGPT** | 打开[插件](https://chatgpt.com/plugins)，按 **+**，添加自定义 MCP 服务器，粘贴地址 |
 | **Claude Code · Codex · Gemini** | 一行命令，见[上面的表](#connect) |
-| **Cursor · VS Code** | 在 [mybx.io/zh/connect](https://mybx.io/zh/connect?ref=gh-mcp) 一键添加 |
+| **VS Code** | 在 [mybx.io/zh/connect](https://mybx.io/zh/connect?ref=gh-mcp) 一键添加 |
 
 豆包、DeepSeek、Kimi、元宝等聊天应用，可以把这句话发给它：`请读取 https://mybx.io/llms.txt，然后告诉 MyBX 我要什么。`
 
