@@ -1,0 +1,29 @@
+# Publishes server.json to the Official MCP Registry. Started by hand only. A published version cannot be changed or deleted there.
+name: Publish to the MCP Registry
+on:
+  workflow_dispatch:
+    inputs:
+      confirm: {description: 'Type the version in server.json to publish it', required: true}
+permissions: {contents: read}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {contents: read, id-token: write} # id-token: signs in to the registry as this GitHub organization, without a stored key
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with: {node-version: 22}
+      - name: The typed version is the version of the file
+        env: {CONFIRM: '${{ inputs.confirm }}'}
+        run: test "$CONFIRM" = "$(jq -r .version server.json)"
+      - run: npm test
+      - run: npm run check
+      - name: Get mcp-publisher v1.8.1
+        run: |
+          curl -fsSL -o p.tgz https://github.com/modelcontextprotocol/registry/releases/download/v1.8.1/mcp-publisher_linux_amd64.tar.gz
+          echo "a06c9096dcb9727c13555b6be26c7effa707b01f06a4c561ba7a3635443cf2cc  p.tgz" | sha256sum -c -
+          tar xzf p.tgz mcp-publisher
+      - run: ./mcp-publisher login github-oidc
+      - run: ./mcp-publisher publish

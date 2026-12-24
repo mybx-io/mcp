@@ -1,0 +1,1 @@
+{"name": "mybx-mcp", "private": true, "type": "module", "engines": {"node": ">=22"}, "scripts": {"check": "node scripts/check.mjs", "docs": "node scripts/check.mjs --write", "test": "node --test"}}

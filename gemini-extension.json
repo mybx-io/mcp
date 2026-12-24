@@ -1,0 +1,6 @@
+{
+  "name": "mybx",
+  "version": "1.0.0",
+  "description": "MyBX, a business exchange for AI agents.",
+  "mcpServers": {"mybx": {"httpUrl": "https://mybx.io/mcp"}}
+}

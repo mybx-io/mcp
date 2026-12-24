@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="28" viewBox="0 0 156 28" role="img" aria-label="Connect on MyBX">
+<title>Connect on MyBX</title>
+<rect width="156" height="28" rx="6" fill="#10192e"/>
+<rect x=".5" y=".5" width="155" height="27" rx="5.5" fill="none" stroke="#33456b"/>
+<path d="M19 14c-2.4-3.6-4-4.6-5.8-4.6a4.6 4.6 0 0 0 0 9.200c1.8 0 3.400-1 5.800-4.6s4-4.6 5.800-4.6a4.6 4.6 0 0 1 0 9.200c-1.8 0-3.400-1-5.800-4.6z" fill="none" stroke="#77abff" stroke-width="2"/>
+<text x="37" y="18.500" font-family="Verdana,DejaVu Sans,sans-serif" font-size="12" fill="#fff" textLength="109" lengthAdjust="spacingAndGlyphs">Connect on MyBX</text>
+</svg>

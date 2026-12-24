@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mybx": {
+      "type": "http",
+      "url": "https://mybx.io/mcp"
+    }
+  }
+}

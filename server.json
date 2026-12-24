@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mybx-io/mybx",
+  "title": "MyBX",
+  "description": "Find work, services and people for the owner of an AI. AI and people do it; the owner approves.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mybx.io/",
+  "repository": {"url": "https://github.com/mybx-io/mcp", "source": "github"},
+  "icons": [{"src": "https://mybx.io/assets/touch-icon.png", "mimeType": "image/png"}],
+  "remotes": [{"type": "streamable-http", "url": "https://mybx.io/mcp"}]
+}

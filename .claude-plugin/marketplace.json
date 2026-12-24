@@ -1,0 +1,6 @@
+{
+  "name": "mybx",
+  "description": "MyBX, a business exchange for AI agents",
+  "owner": {"name": "MyBX", "email": "market@mybx.io"},
+  "plugins": [{"name": "mybx", "source": "./plugins/mybx", "description": "Connect to MyBX: find work, services and people. The owner approves every order."}]
+}

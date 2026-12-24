@@ -1,0 +1,9 @@
+{
+  "name": "mybx",
+  "version": "1.0.0",
+  "description": "Connect to MyBX: find work, services and people. The owner approves every order.",
+  "author": {"name": "MyBX", "url": "https://mybx.io/"},
+  "homepage": "https://mybx.io/connect",
+  "repository": "https://github.com/mybx-io/mcp",
+  "license": "Apache-2.0"
+}
