@@ -1,7 +1,11 @@
 # Every AI app · 各家 AI 怎么接
 
-One address for all of them: `https://mybx.io/mcp` (Streamable HTTP, no sign-in).
-所有 AI 都用同一个地址：`https://mybx.io/mcp`（Streamable HTTP，不用登录）。
+Public directory only. Use `https://mybx.io/mcp` (Streamable HTTP, no sign-in).
+本页仅说明公开目录。地址为 `https://mybx.io/mcp`（Streamable HTTP，不用登录）。
+
+For the separate owner plugin, see [account setup](../README.md#connect-your-account). It uses `https://mybx.io/api/mcp` and requires authorization.
+
+连接个人账户需要授权。请按 [插件说明](../README.md#connect-your-account) 设置 `https://mybx.io/api/mcp`。
 
 **Tested · 实测** means that we installed it on 24 December 2026. **By its guide · 按说明** means that the steps follow the app's own documentation, which the link opens, and we have not run them ourselves. **Not verified · 没有核实** means that we have neither. Links read on 24 December 2026. Something wrong? [Tell us](https://github.com/mybx-io/mcp/issues).
 
