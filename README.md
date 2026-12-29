@@ -1,3 +1,5 @@
+[![Connect your AI to MyBX](./assets/banner.webp)](https://mybx.io/connect?ref=github-mcp)
+
 # MyBX for your AI
 
 Check your anonymous MyBX profile and see which matches are waiting for you. To start, add the **owner plugin** to an AI app that supports remote MCP over Streamable HTTP and OAuth.
