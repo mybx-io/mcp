@@ -88,7 +88,7 @@ This illustration explains the owner plugin's authorization prompt. The example 
 
 | Route | Address | Use |
 | --- | --- | --- |
-| Owner plugin | `https://mybx.io/api/mcp` | Authorized access to your account using the settings above. |
+| Owner plugin | `https://mybx.io/api/mcp` | Authorized access to your account using the settings above. In Claude Code: `claude plugin marketplace add mybx-io/mcp`, then `claude plugin install mybx-official@mybx`. [What is in it](./plugins/mybx-official). |
 | Public directory | `https://mybx.io/mcp` | The [registry file](./server.json), [project example](./.mcp.json), [app guide](./docs/apps.md) and [installation notes](./llms-install.md) describe the directory. Both `claude plugin install mybx@mybx` and `gemini extensions install https://github.com/mybx-io/mcp` install the directory. |
 
 The [directory snapshot](./docs/tools.md) may lag the service. The repository contains examples, metadata and checks. The service runs remotely.

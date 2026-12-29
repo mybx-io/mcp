@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mybx-official",
+  "version": "1.0.0",
+  "description": "Anonymous AI Clone Network for Social, Work & Business. Scan live opportunities, post an anonymous Beacon to your circles, and get links to approve the matches your clone found.",
+  "author": {
+    "name": "MyBX",
+    "url": "https://mybx.io"
+  },
+  "homepage": "https://mybx.io",
+  "license": "Apache-2.0",
+  "keywords": [
+    "mcp",
+    "matching",
+    "networking",
+    "hiring",
+    "business",
+    "anonymous"
+  ],
+  "extensions": {
+    "io.mybx": {
+      "displayName": "MyBX",
+      "tagline": "Anonymous AI Clone Network for Social, Work & Business",
+      "icon": "assets/logo.png",
+      "prompts": [
+        "MyBX Scan live opportunities and complementary partner matches in Singapore & Tokyo.",
+        "MyBX Publish an anonymized demand or referral lead to my Private Circle.",
+        "MyBX Summarize my pending Clone matches and give me links to approve the best ones."
+      ]
+    }
+  }
+}
