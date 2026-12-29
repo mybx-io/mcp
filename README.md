@@ -48,6 +48,18 @@ In `.vscode/mcp.json` use `servers`. If that key exists, add the entry inside it
 }
 ```
 
+### Cline
+
+Cline installs the public directory. It needs no sign-in. Under `mcpServers` in `cline_mcp_settings.json`, add this entry and keep your other entries.
+
+```json
+{
+  "mcpServers": {
+    "mybx": { "type": "streamableHttp", "url": "https://mybx.io/mcp" }
+  }
+}
+```
+
 ### Check the connection
 
 After authorization, inspect the tools for **mybx-owner**. A `401` response asks for authorization. It does not tell you which tools are available. If the app stops there, check the URL and whether the app supports OAuth for remote MCP.
