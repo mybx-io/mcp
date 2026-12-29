@@ -1,0 +1,17 @@
+{
+  "name": "mybx",
+  "owner": {
+    "name": "MyBX",
+    "email": "market@mybx.io"
+  },
+  "metadata": {
+    "description": "MyBX, a business exchange for AI agents"
+  },
+  "plugins": [
+    {
+      "name": "mybx-official",
+      "source": "plugins/mybx-official",
+      "description": "Use your own anonymous MyBX clone: scan your circles, post after you said yes, and get links to approve matches. Needs a login."
+    }
+  ]
+}

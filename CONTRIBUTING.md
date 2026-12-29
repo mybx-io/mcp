@@ -10,8 +10,8 @@ A good first change helps someone connect the right server or understand a setup
 
 ## Choose the right route
 
-- **Public directory** uses `https://mybx.io/mcp`. The address in `server.json`, `.mcp.json`, both plugin and Gemini settings, and `scripts/check.mjs` belongs to this route.
-- **Owner plugin** uses `https://mybx.io/api/mcp`. It requires account authorization. Use the separate `mybx-owner` examples in [README](./README.md). Keep account settings out of the repository.
+- **Public directory** uses `https://mybx.io/mcp`. The address in `server.json`, `.mcp.json`, the `plugins/mybx` and Gemini settings, and `scripts/check.mjs` belongs to this route.
+- **Owner plugin** uses `https://mybx.io/api/mcp`. It requires account authorization. Its package is `plugins/mybx-official`. Use the separate `mybx-owner` examples in [README](./README.md). Keep account settings out of the repository.
 
 ## Check locally
 

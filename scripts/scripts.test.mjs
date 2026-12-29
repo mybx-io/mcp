@@ -17,6 +17,18 @@ test('every way in names the same address', () => {
   assert.ok(json('server.json').description.length <= 100, 'the registry takes 100 characters');
 });
 
+test('the owner plugin is listed and names the owner address, never the public one', () => {
+  const dir = 'plugins/mybx-official';
+  for (const list of ['.claude-plugin', '.cursor-plugin']) assert.ok(json(`${list}/marketplace.json`).plugins.some(one => one.name === 'mybx-official' && one.source.replace('./', '') === dir), list);
+  for (const file of ['.mcp.json', 'mcp.json']) {
+    const {mcpServers} = json(`${dir}/${file}`);
+    assert.deepEqual(Object.keys(mcpServers), ['mybx-owner'], file);
+    assert.equal(mcpServers['mybx-owner'].url, 'https://mybx.io/api/mcp', file);
+  }
+  const {version} = json(`${dir}/plugin.json`);
+  for (const path of ['.claude-plugin', '.cursor-plugin']) assert.equal(json(`${dir}/${path}/plugin.json`).version, version, path);
+});
+
 test('the check finds a missing title, a missing hint, another server and an old list', () => {
   const kept = {tools: [tool()]};
   assert.deepEqual(problems({server: 'mybx', tools: [tool()]}, kept), []);

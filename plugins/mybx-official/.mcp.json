@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mybx-owner": {
+      "type": "http",
+      "url": "https://mybx.io/api/mcp"
+    }
+  }
+}
