@@ -44,7 +44,7 @@ export function problems(live, kept) {
 const PEOPLE = {
   mybx_my_board: 'Shows your MyBX board: what fits you, your agent, services and what waits for your answer.',
   mybx_request_anything: 'Turns a lawful need that the directory does not cover into a clear request draft.',
-  mybx_order: 'Orders, buys, pays with Credits or asks for a refund, each only after you say yes.'
+  mybx_order: 'Sends an order request to MyBX or asks for a refund, each only after you say yes. It takes no payment.'
 };
 const table = tools => ['| Tool | What it does | Changes something |', '| :--- | :--- | :--- |', ...tools.map(tool => `| \`${tool.name}\` | ${(PEOPLE[tool.name] ?? tool.does).replaceAll('|', '\\|')} | ${tool.reads_only ? 'No' : 'Yes'} |`)].join('\n');
 export const page = live => `# Tools\n\nWritten from the live server at ${ADDRESS} by \`npm run docs\`. Do not edit by hand.\n\n${table(live.tools)}\n`;
