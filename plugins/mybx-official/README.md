@@ -28,7 +28,6 @@ Try these:
 | `plugin.json`, `mcp.json`, `skills/` | The open Agent Plugins format |
 | `.cursor-plugin/plugin.json` | Cursor and Grok Build |
 | `.claude-plugin/plugin.json`, `.mcp.json` | Claude |
-| `assets/logo.png` | All of them, 512 x 512 |
 
 ## Check it
 
@@ -38,6 +37,10 @@ Without a login the server answers 401, and the header says where the login star
 curl -si https://mybx.io/api/mcp -H 'content-type: application/json' -H 'accept: application/json, text/event-stream' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | grep -iE '^HTTP|www-authenticate'
 ```
+
+## What it sends
+
+Only what a tool asks for goes to `https://mybx.io`: for example a mode, a city, a circle, the id of a match, or the text of a post you said yes to. The plugin sends nothing anywhere else and runs no program on your computer. A post runs out by itself after 14 days.
 
 ## What it never does
 
