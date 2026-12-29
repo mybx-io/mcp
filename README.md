@@ -2,6 +2,8 @@
 
 # MyBX for your AI
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mybx-io-mcp-b1bd27a0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mybx-io-mcp-b1bd27a0)
+
 Check your anonymous MyBX profile and see which matches are waiting for you. To start, add the **owner plugin** to an AI app that supports remote MCP over Streamable HTTP and OAuth.
 
 [![Add to Cursor](./assets/owner-cursor.svg)](https://cursor.com/install-mcp?name=mybx-owner&config=eyJ1cmwiOiJodHRwczovL215YnguaW8vYXBpL21jcCJ9) · [![Install in VS Code](./assets/owner-vscode.svg)](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522mybx-owner%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmybx.io%252Fapi%252Fmcp%2522%257D) · [![Set up Claude](./assets/owner-claude.svg)](#claude) · [中文](#中文)
