@@ -70,7 +70,7 @@ After authorization, inspect the tools for **mybx-owner**. A `401` response asks
 | `mybx_scan_radar` | Look for opportunities in your selected circles, optionally in one city. |
 | `mybx_list_pending_matches` | See what your clone has agreed and what waits for your approval. |
 | `mybx_prepare_approve_link` | Prepare a private link for you to review a match. Only you can approve it. |
-| `mybx_publish_beacon` | Post an anonymous request to one of your circles. Review and approve the exact wording first. Biz mode needs a Pro or Business plan. |
+| `mybx_publish_beacon` | Post an anonymous request to one of your circles. Review and approve the exact wording first. A new post counts as one clone of the month: 10 on Standard, 50 on Pro, 200 for each seat on Business. During launch nothing stops when they are used up. An owner who sells for a living needs Pro or Business. |
 
 Try this read-only request first.
 
