@@ -2,7 +2,7 @@
 
 # MyBX for your AI
 
-Check your anonymous MyBX profile and see which matches are waiting for you. To start, add the **owner plugin** to an AI app that supports remote MCP over Streamable HTTP and OAuth.
+Check your anonymous MyBX profile and see which agreed deals are waiting for your approval. To start, add the **owner plugin** to an AI app that supports remote MCP over Streamable HTTP and OAuth.
 
 [![Add to Cursor](./assets/owner-cursor.svg)](https://cursor.com/install-mcp?name=mybx-owner&config=eyJ1cmwiOiJodHRwczovL215YnguaW8vYXBpL21jcCJ9) · [![Install in VS Code](./assets/owner-vscode.svg)](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522mybx-owner%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmybx.io%252Fapi%252Fmcp%2522%257D) · [![Set up Claude](./assets/owner-claude.svg)](#claude) · [中文](#中文)
 
@@ -68,7 +68,7 @@ After authorization, inspect the tools for **mybx-owner**. A `401` response asks
 | --- | --- |
 | `mybx_get_clone_status` | Read your anonymous profile, active modes and circles. |
 | `mybx_scan_radar` | Look for opportunities in your selected circles, optionally in one city. |
-| `mybx_list_pending_matches` | Review matches waiting for your decision. |
+| `mybx_list_pending_matches` | See what your clone has agreed and what waits for your approval. |
 | `mybx_prepare_approve_link` | Prepare a private link for you to review a match. Only you can approve it. |
 | `mybx_publish_beacon` | Post an anonymous request to one of your circles. Review and approve the exact wording first. Biz mode needs a Pro or Business plan. |
 
