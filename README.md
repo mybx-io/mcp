@@ -78,6 +78,8 @@ Try this read-only request first.
 
 If the list differs, check which entry you opened. Keep names, contact details, links and prices out of requests. Never share approval links or private results in an issue.
 
+If MyBX is useful to you, a star helps other people find it.
+
 ### Why the app asks for authorization
 
 This illustration explains the owner plugin's authorization prompt. The example stops before the account is connected.
@@ -111,3 +113,5 @@ We credit contributors with their permission. See [how recognition works](./CONT
 要查看自己的分身，请使用支持远程 MCP 和 OAuth 的应用，添加 `mybx-owner`，填入 `https://mybx.io/api/mcp`。核对地址和权限后，由本人授权。看到 401 时还没接通。先核对上表五项，再用 `mybx_get_clone_status` 查看自己已开启的圈子。
 
 发布前先逐字确认。生成确认链接不会自动同意匹配。仓库现有 `server.json` 对应公开目录 `https://mybx.io/mcp`，请为个人插件另建条目。
+
+如果 MyBX 对你有用，欢迎点星，让更多人找到它。
