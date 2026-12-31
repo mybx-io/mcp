@@ -10,12 +10,12 @@ const OWNER_ADDRESS = 'https://mybx.io/api/mcp';
 
 // Offline repository checks only. Importing check.mjs does not run its CLI.
 // Published registry identity and connection settings are outside this change.
-test('the public directory catalog has 32 uniquely named tools', () => {
+test('the public directory catalog has 38 uniquely named tools', () => {
   const kept = catalog();
   assert.equal(ADDRESS, PUBLIC_ADDRESS);
   assert.equal(kept.server, 'mybx');
   assert.ok(Array.isArray(kept.tools), 'docs/tools.json must contain a tools array');
-  assert.equal(kept.tools.length, 32, 'the public catalog must not revert to 14 tools');
+  assert.equal(kept.tools.length, 38, 'the public catalog must not revert to 14 tools');
   const names = kept.tools.map(tool => tool.name);
   for (const name of names) {
     assert.equal(typeof name, 'string');
