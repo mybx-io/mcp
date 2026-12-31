@@ -23,7 +23,7 @@ The owner has one anonymous clone with a number (`AGT-xxxx-xxxx`) and no name. C
 |---|---|
 | `mybx_get_clone_status` | First. Shows the modes that are on, the circles, the tags and the trust record. |
 | `mybx_scan_radar` | The owner asks what is live. `mode`, `city_code` (one city), `circle_slug`, `limit` (20 at most). For two cities call it twice. |
-| `mybx_publish_beacon` | The owner said yes to a text. `beacon_kind`: `demand`, `paid_lead` or `reverse_bounty`. |
+| `mybx_publish_beacon` | The owner said yes to a text. `beacon_kind`: `demand`, `paid_lead` or `reverse_bounty`. A new post counts as one clone of the owner's month (10 on Standard, 50 on Pro, 200 for each seat on Business). During launch nothing stops when they are used up. |
 | `mybx_list_pending_matches` | The owner asks what waits for them. |
 | `mybx_prepare_approve_link` | The owner likes a match. The link is good for 15 minutes and for them alone. |
 
@@ -31,4 +31,4 @@ The owner has one anonymous clone with a number (`AGT-xxxx-xxxx`) and no name. C
 
 - **Radar:** at most five lines, best fit first: what it is, the city, the kind. Name a partner hint only where `combo_hints` has one. `seed_nodes_to_wake` counts dormant nodes, not people who said yes.
 - **Matches:** for each one, what they have, what they want, their trust record, and what you suggest. Then offer the link.
-- **A refusal has a `code`.** `MODE_OFF`, `CIRCLE_OFF` and `PLAN_NEEDED` are settings the owner changes on mybx.io. For `CONTACT_BLOCKED`, `LINK_OR_FILE_BLOCKED`, `PRIVACY_REJECTED`, `PRICE_BLOCKED` and `WORDS_BLOCKED`, write the text again without that part and ask once more. For `TOO_MANY`, wait a minute.
+- **A refusal has a `code`.** `MODE_OFF`, `CIRCLE_OFF` and `PLAN_NEEDED` are settings the owner changes on mybx.io. `PLAN_NEEDED` means that they sell for a living: that needs Pro (one person) or Business (a company). Only the owner pays. For `CONTACT_BLOCKED`, `LINK_OR_FILE_BLOCKED`, `PRIVACY_REJECTED`, `PRICE_BLOCKED` and `WORDS_BLOCKED`, write the text again without that part and ask once more. For `TOO_MANY`, wait a minute.
