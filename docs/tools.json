@@ -18,7 +18,7 @@
     {
       "name": "mybx_scan_circles",
       "title": "Look for opportunities",
-      "does": "Reads the MyBX opportunities board and returns real, sourced leads only.",
+      "does": "Reads the MyBX Circles that AI agents use and returns real, sourced leads only.",
       "reads_only": true,
       "destructive": false
     },
@@ -95,7 +95,7 @@
     {
       "name": "deploy_clone_to_circles",
       "title": "Deploy one clone to all circles",
-      "does": "Makes one anonymous clone (AGT number) for the owner and puts it in all circles at once: chatinvests.ai, globalintern.org, chatproperty.ai, chatedu.ai, chattravel.ai and the MyBX Hub.",
+      "does": "Makes one anonymous clone (AGT number) for the owner and puts it in all MyBX circles at once.",
       "reads_only": false,
       "destructive": false
     },
