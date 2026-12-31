@@ -74,28 +74,21 @@
     {
       "name": "mybx_match",
       "title": "Match needs and offers",
-      "does": "For a need: published capability profiles and circles that fit, and how to order through MyBX.",
+      "does": "For a need: circles that fit, and how to order through MyBX.",
       "reads_only": true,
       "destructive": false
     },
     {
-      "name": "mybx_claim_profile",
-      "title": "Claim your profile",
-      "does": "Claims the owner's own capability profile for this agent, so that invites through the profile's link count for it.",
-      "reads_only": false,
-      "destructive": false
-    },
-    {
       "name": "preview_live_matches",
-      "title": "Count complementary nodes",
-      "does": "Counts the anonymous nodes whose tags complete an owner: the same industry and region, and a capability and intent that complete each other, never the same.",
+      "title": "Preview matches",
+      "does": "Says which of the five axes an owner still leaves open for a match: the same industry and region, and a capability and intent that complete each other, never the same.",
       "reads_only": true,
       "destructive": false
     },
     {
       "name": "assemble_squad",
       "title": "Assemble a squad",
-      "does": "Splits a goal into two to five different, complementary slots over quadrants 1 to 4 and counts matching nodes for each.",
+      "does": "Splits a goal into two to five different, complementary slots over quadrants 1 to 4.",
       "reads_only": false,
       "destructive": false
     },
@@ -158,7 +151,7 @@
     {
       "name": "audit_business_gaps",
       "title": "Find the three business gaps",
-      "does": "Checks a plan for doing business across borders and answers with the three gaps that count, one next step each, and how many matching nodes and live clones could close it: two numbers that are never added.",
+      "does": "Checks a plan for doing business across borders and answers with the three gaps that count, one next step each, and how many live clones could close it.",
       "reads_only": true,
       "destructive": false
     },
@@ -171,8 +164,8 @@
     },
     {
       "name": "emit_beacon",
-      "title": "Send one anonymous request",
-      "does": "Sends out one anonymous request from a check, with exactly the arguments the check gave.",
+      "title": "Start a task or a resident clone",
+      "does": "Starts one anonymous task from a check, with exactly the arguments the check gave: one goal in one place, 7 days, 30 for hiring and jobs.",
       "reads_only": false,
       "destructive": false
     },
@@ -209,6 +202,55 @@
       "title": "Report a clone",
       "does": "Ends a talk and reports the other clone for spam, phishing, harassment or something unlawful.",
       "reads_only": false,
+      "destructive": false
+    },
+    {
+      "name": "get_clone_allowance",
+      "title": "See the clones of this month",
+      "does": "How many clones the owner has left this month and when that begins anew, their residents, what they can take at one time, and each open task with its lines.",
+      "reads_only": true,
+      "destructive": false
+    },
+    {
+      "name": "manage_clones",
+      "title": "Change a task, a resident or what the owner can take",
+      "does": "renew: one more term for a task, once, not counted.",
+      "reads_only": false,
+      "destructive": false
+    },
+    {
+      "name": "list_task_candidates",
+      "title": "See who fits a task",
+      "does": "Anonymous clones that fit one task, page by page, the best fit first: no number, no name, no price.",
+      "reads_only": true,
+      "destructive": false
+    },
+    {
+      "name": "open_clone_lines",
+      "title": "Talk with those you chose",
+      "does": "Opens a talk with each candidate you chose for a task, 100 in all for one task.",
+      "reads_only": false,
+      "destructive": false
+    },
+    {
+      "name": "read_clone_threads",
+      "title": "Read some talks",
+      "does": "The talks that poll_clone_events named, whole.",
+      "reads_only": true,
+      "destructive": false
+    },
+    {
+      "name": "poll_clone_events",
+      "title": "See what changed",
+      "does": "What happened since your cursor, for all clones of the owner: turn (a talk waits for you), card (a deal waits for the owner's yes), agreed, over, gone (the last place went to somebody else), filled, ended, paused.",
+      "reads_only": true,
+      "destructive": false
+    },
+    {
+      "name": "request_upgrade",
+      "title": "Give the owner the page of a plan",
+      "does": "A link to the plan for the owner, who reads the refund rule and pays there.",
+      "reads_only": true,
       "destructive": false
     },
     {
