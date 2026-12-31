@@ -95,6 +95,8 @@ This illustration explains the owner plugin's authorization prompt. The example 
 
 The [directory snapshot](./docs/tools.md) may lag the service. The repository contains examples, metadata and checks. The service runs remotely.
 
+Public skills a person installs in their own AI are listed in [skills](./skills/).
+
 ## Help improve the setup
 
 [Find a first issue](https://github.com/mybx-io/mcp/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) or propose a small fix. See [Contributing](./CONTRIBUTING.md) for offline checks and [Security](./SECURITY.md) for private reports.
